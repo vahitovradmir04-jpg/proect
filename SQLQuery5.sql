@@ -1,0 +1,5 @@
+﻿CREATE TABLE UsersLogin(
+Id INT IDENTITY(1,1) PRIMARY KEY,
+Login NVARCHAR(50),
+Password NVARCHAR(50)
+);

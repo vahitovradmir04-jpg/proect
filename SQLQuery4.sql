@@ -1,0 +1,6 @@
+﻿CREATE TABLE Payments(
+Id INT IDENTITY(1,1) PRIMARY KEY,
+ChargeId INT,
+PaymentDate DATE,
+Amount DECIMAL(10,2)
+);

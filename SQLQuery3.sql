@@ -1,0 +1,7 @@
+﻿CREATE TABLE Charges(
+Id INT IDENTITY(1,1) PRIMARY KEY,
+UserId INT,
+ServiceId INT,
+Amount DECIMAL(10,2),
+Period NVARCHAR(20)
+);

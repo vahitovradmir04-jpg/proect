@@ -1,0 +1,5 @@
+﻿CREATE TABLE Services(
+Id INT IDENTITY(1,1) PRIMARY KEY,
+ServiceName NVARCHAR(100),
+Tariff DECIMAL(10,2)
+);
